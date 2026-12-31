@@ -1,0 +1,6 @@
+{
+  "name": "Sévre Derm",
+  "description": "Clinical barrier-first derma-cosmetic skincare formulated in Geneva. Fragrance-free, dermatologist-tested essentials for sensitive and compromised skin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
